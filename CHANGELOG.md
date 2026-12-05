@@ -4,6 +4,52 @@ User-facing changes in each release. Downloads are on the [Releases](https://git
 
 每个版本中用户能感知到的变化。安装包见 [Releases](https://github.com/seastart/vinez/releases) 页面。
 
+## v0.4.2 — 2026-12-05
+
+Small fixes and polish on top of 0.4.1, plus Android readiness for Google Play.
+
+### Added
+
+- Activity: a card waiting on your answer now has an "Answer" button that jumps straight to the question.
+- My devices: each device now shows its app version and operating system.
+- Task timeline: shows when the agent got stuck on a model API error.
+
+### Changed
+
+- Chat-started tasks no longer get a placeholder title from a greeting; the title is written once the first real request arrives.
+- Activity: outbound messages are labeled "System" or "Delivery".
+
+### Fixed
+
+- Phone browsers: the project and agent pickers in "New task" couldn't be changed.
+- Task overview: "Changes" no longer lists unrelated uncommitted files in the project workspace.
+- Desktop app on older macOS: PDF preview works again.
+- Web: the Activity page refreshes as soon as it becomes visible again; the "Show more" arrow on questions pointed the wrong way.
+- Android: native libraries are aligned to 16 KB pages, as Google Play requires.
+
+---
+
+一句话：在 0.4.1 基础上的小修小补，并为安卓上架 Google Play 做好准备。
+
+### 新增
+
+- 「动态」：在问你的卡片尾部多了「去回答」，一点直接跳到提问处。
+- 「我的设备」：每台设备显示 App 版本和操作系统。
+- 任务时间线：agent 卡在模型接口报错上时会标出来。
+
+### 变更
+
+- 从聊天发起的任务不再拿一句开场白当占位标题，第一句正事进来后再起标题。
+- 「动态」：发出去的消息标上「系统」或「交付」。
+
+### 修复
+
+- 手机浏览器：「新建任务」里的项目和 agent 下拉选不了。
+- 任务概况：「改动」不再把项目工作区里不相干的未提交文件算进来。
+- 老版本 macOS 上的桌面客户端：PDF 预览恢复正常。
+- 网页：「动态」页重新看得见时立刻刷新；提问正文「展开全文」的箭头方向反了。
+- 安卓：原生库按 16 KB 内存页对齐，满足 Google Play 的要求。
+
 ## v0.4.1 — 2026-12-02
 
 Lighter and steadier: the desktop app and web pages use much less battery, and tasks no longer get stuck when a chat app has connection trouble.

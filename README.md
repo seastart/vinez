@@ -19,27 +19,32 @@ Vinez is the AI engineering execution center for teams. It turns your team’s e
 
 ### Getting started
 
-**Let AI install it.** On the machine that will run the server, open Claude Code, Codex, or any other AI tool that can run commands there, and send it:
+Your whole team shares one Vinez server: install it once on an always-on computer, and every task runs there. Teammates assign work from chat, or connect from a browser or the app — they install nothing.
+
+**Let AI install it.** On the computer that will be the server, open Claude Code, Codex, or any other AI tool that can run commands there, and send it:
 
 ```text
-Following https://vinez.ai/install.md, install Vinez on this machine and import the code repositories I work on. When a step needs me to do something in a platform console, stop and tell me what to do.
+Following https://vinez.ai/install.md, set up this machine as my team’s Vinez server and import the code repositories I work on. When a step needs me to do something in a platform console, stop and tell me what to do.
 ```
 
-It handles the install, the health check and importing projects; for the chat channel, it walks you through creating the bot and getting its credentials. Or do it by hand:
+It handles the install, the health check and importing projects; for the chat app, it walks you through creating the bot and getting its credentials. Or do it yourself:
 
-**1. Install the server.** Pick an always-on machine your team can reach (macOS or Linux; Windows via WSL2) and run:
+**1. Install with one command.** Pick an always-on computer your team can reach to be the server (macOS or Linux; on Windows, use WSL2) and run:
 
 ```bash
 curl -fsSL https://vinez.ai/install.sh | sh
 ```
 
-When it finishes, it prints the address of the admin console and how to sign in. Sign in to an agent CLI (Claude Code or Codex) once on this machine; it runs tasks for the whole team.
+When it finishes, your browser opens with you already signed in, right on the setup page:
 
-To upgrade later, run `vinezd upgrade` or re-run the install command.
+- **Get an agent ready** — no Claude Code or Codex yet? One click installs it. No official account? Enter a key for a model service such as DeepSeek or Kimi instead.
+- **Import projects** — it lists the code folders you’ve already used on this computer; tick the ones you want.
 
-**2. Connect a chat channel.** WeCom, Feishu, Slack and DingTalk are supported — see [Connect a chat channel](https://vinez.ai/channels?lang=en). No public IP or domain needed. From then on, teammates just message the bot; they install nothing.
+That’s enough to start creating tasks in the browser. To upgrade later, run `vinezd upgrade` or run the install command again.
 
-**3. Optional: install a client.** To watch the live terminal, review file changes, or take over a task yourself, use the web console or the desktop / mobile app from the [download page](https://vinez.ai/download?lang=en) (iOS: [App Store](https://apps.apple.com/app/id6806147128)).
+**2. Connect your chat app.** WeCom, Feishu, Slack and DingTalk are supported. Create a bot on the platform and enter its credentials in the web app under *System status → Chat channels* — step by step in [Connect a chat channel](https://vinez.ai/channels?lang=en). No public IP or domain needed. From then on, teammates just message the bot; they install nothing.
+
+**3. Optional: watch it work.** Open the web app to see what’s waiting for your answer, the whole team’s board, each task’s live terminal and file changes — or take over yourself. Desktop and mobile apps are on the [download page](https://vinez.ai/download?lang=en) (iOS: [App Store](https://apps.apple.com/app/id6806147128)); pair them from *My devices* in the web app.
 
 Full walkthrough: [Getting started guide](https://vinez.ai/guide?lang=en).
 
@@ -72,27 +77,32 @@ Vinez 是面向团队的 AI 工程执行中枢：装在一台常开机器上的�
 
 ### 安装和使用
 
-**让 AI 帮你装。** 在要做服务端的那台机器上打开 Claude Code、Codex 或其他能执行命令的 AI 工具，把这段话发给它：
+全队共用一台 Vinez 服务器：在一台常开的电脑上装一次，任务都在它上面跑。同事在聊天里派活，或者用浏览器、App 连上来，自己什么都不用装。
+
+**让 AI 帮你装。** 在要当服务器的那台电脑上打开 Claude Code、Codex 或其他能执行命令的 AI 工具，把这段话发给它：
 
 ```text
-参考 https://vinez.ai/install.md ，帮我在这台机器上安装 Vinez，并导入我常用的代码仓库。需要我去平台后台操作的步骤，停下来告诉我怎么做。
+参考 https://vinez.ai/install.md ，帮我把这台机器装成团队的 Vinez 服务器，并导入我常用的代码仓库。需要我去平台后台操作的步骤，停下来告诉我怎么做。
 ```
 
-它会完成安装、体检和导入项目；接聊天通道时，会带你走一遍建机器人、拿凭据的步骤。也可以手动安装：
+它会完成安装、体检和导入项目；接聊天工具时，会带你走一遍建机器人、拿凭据的步骤。也可以自己动手：
 
-**1. 安装服务端。** 挑一台团队都能访问的常开机器（macOS 或 Linux；Windows 经 WSL2），运行：
+**1. 一行命令装好。** 挑一台团队都能连上的常开电脑当服务器（macOS 或 Linux；Windows 可以用 WSL2），执行：
 
 ```bash
 curl -fsSL https://vinez.ai/install.sh | sh
 ```
 
-安装结束时会打印管理页面的地址与登录方式。再在这台机器上装好并登录一次 agent CLI（Claude Code 或 Codex），全团队的任务都由它执行。
+装完浏览器会自动打开，已经替你登录好，直接进入设置页：
 
-以后升级执行 `vinezd upgrade`，或重新执行安装命令。
+- **准备 agent**：还没装 Claude Code 或 Codex，点一下就装；没有官方账号，也可以填一个 DeepSeek、Kimi 等模型服务的 key。
+- **导入项目**：页面会列出这台电脑上用过的代码目录，勾选导入即可。
 
-**2. 接入聊天通道。** 支持企业微信、飞书、Slack、钉钉，步骤见[接入聊天通道](https://vinez.ai/channels)，不需要公网 IP、不需要域名。之后同事在聊天里给机器人发消息即可，什么都不用装。
+做完这两步，就能在网页上新建任务了。以后升级执行 `vinezd upgrade`，或重新执行一次安装命令。
 
-**3. 可选：安装客户端。** 想看实时终端、逐行查改动，或者亲自接管任务时，用 Web 控制台，或从[下载页](https://vinez.ai/download)安装桌面与移动客户端（iOS：[App Store](https://apps.apple.com/app/id6806147128)）。
+**2. 接入聊天工具。** 支持企业微信、飞书、Slack、钉钉。在平台上建一个机器人，把凭据填进网页的「系统状态 → 聊天通道」即可，各家的步骤见[接入聊天通道](https://vinez.ai/channels)。不需要公网 IP，也不需要域名。之后同事在聊天里给机器人发消息就能派活，什么都不用装。
+
+**3. 可选：看它干活。** 打开网页，能看到哪些任务在等你回答、全队的看板、每个任务的实时终端和文件改动，也可以自己接手。桌面与手机客户端见[下载页](https://vinez.ai/download)（iOS：[App Store](https://apps.apple.com/app/id6806147128)），在网页「我的设备」里配对即可。
 
 完整说明见官网[使用指南](https://vinez.ai/guide)。
 
