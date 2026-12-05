@@ -49,7 +49,21 @@ That’s enough to start creating tasks in the browser. To upgrade later, run `v
 Full walkthrough: [Getting started guide](https://vinez.ai/guide?lang=en).
 
 <p align="center">
+  <sub>Open it and start with what involves you — anything waiting for your answer sits at the top.</sub>
+  <br />
+  <img src="https://vinez.ai/imgs/activity-en.png" width="820" alt="The Activity page: tasks waiting for your answer at the top, recent progress on your other tasks below" />
+</p>
+
+<p align="center">
+  <sub>The whole team’s work on one board.</sub>
+  <br />
   <img src="https://vinez.ai/imgs/board-en.png" width="820" alt="The Vinez board: every task your team has in flight or finished, in five columns" />
+</p>
+
+<p align="center">
+  <sub>One task, one page: what it delivered, what you said back and forth, which files it changed.</sub>
+  <br />
+  <img src="https://vinez.ai/imgs/timeline-en.png" width="820" alt="A task’s conversation page: the delivery report, the messages back and forth, and a summary of file changes" />
 </p>
 
 **Links:**
@@ -107,7 +121,21 @@ curl -fsSL https://vinez.ai/install.sh | sh
 完整说明见官网[使用指南](https://vinez.ai/guide)。
 
 <p align="center">
+  <sub>打开先看跟你有关的：在等你回答的排在最上面。</sub>
+  <br />
+  <img src="https://vinez.ai/imgs/activity.png" width="820" alt="动态页：在等你回答的任务排在最上面，下面是最近有进展的任务" />
+</p>
+
+<p align="center">
+  <sub>全队的活，一块看板看完。</sub>
+  <br />
   <img src="https://vinez.ai/imgs/board.png" width="820" alt="Vinez 任务看板：团队里所有正在进行和已经完成的任务，五列一屏看完" />
+</p>
+
+<p align="center">
+  <sub>一个任务，一页看完：交了什么、来回说过什么、改了哪些文件。</sub>
+  <br />
+  <img src="https://vinez.ai/imgs/timeline.png" width="820" alt="任务的对话页：交卷报告、往来消息与改动概况" />
 </p>
 
 **链接：**
