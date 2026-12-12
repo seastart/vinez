@@ -1,5 +1,7 @@
 # Vinez
 
+[English](#english) · [中文](#中文)
+
 **One AI engineering execution center. On call for your whole team.**
 *一套 AI 工程能力，整个团队随时调用。*
 
@@ -9,17 +11,21 @@
 
 **Send a request in your team chat. Vinez keeps working until it’s delivered.**
 
+A customer reports a duplicate order entry. Forward the details to the same bot you use for every project. Vinez works out which project the request belongs to, asks when it needs a decision, and sends back the findings for review. You can get on with your day.
+
 <p align="center">
-  <sub>Just say what needs doing. Which task, which project — its call, not yours.</sub>
+  <sub>Example · Investigating duplicate order entries in team chat</sub>
   <br />
   <img src="https://vinez.ai/imgs/im-mobile-en.png" width="330" alt="A team chat thread: someone asks Vinez to look into duplicate order postings, Vinez opens task #128, reports the root cause, asks which fix to take, and delivers after a one-line answer" />
 </p>
 
-Vinez is the AI engineering execution center for teams. It turns your team’s engineering work into persistent, governed tasks and coordinates AI agents to carry them through to delivery. Every member can assign work, collaborate, and take over from chat, web, or the app — no one has to install, configure, or maintain their own agents.
+Vinez is an AI engineering execution center for teams. A few maintainers set up project rules, tools and permissions on a shared machine. The rest of the team can put Claude Code or Codex to work from Slack, WeCom, Feishu or DingTalk without learning a new interface or choosing an agent.
+
+**How we use it.** From July 1 to October 19, 2026, 20 people on our team ran 3,063 tasks across 22 projects. About **99% of those tasks started in WeCom, Feishu or Slack**. [How teams use Vinez](https://vinez.ai/teams?lang=en)
 
 ### Getting started
 
-Your whole team shares one Vinez server: install it once on an always-on computer, and every task runs there. Teammates assign work from chat, or connect from a browser or the app — they install nothing.
+Start with one project and a recurring task, such as investigating customer reports. Install Vinez on an always-on machine and connect your chat channel. Your team supplies the model subscription or API key. Invite a colleague to send the next request from chat and review the result together.
 
 **Let AI install it.** On the computer that will be the server, open Claude Code, Codex, or any other AI tool that can run commands there, and send it:
 
@@ -81,17 +87,21 @@ This repository only distributes release artifacts (per-platform binaries and cl
 
 **在你们的办公 IM 里发一句需求，Vinez 持续执行到交付。**
 
+客户说有笔订单入账了两次。你把反馈转给群里的 Vinez，接着忙自己的事。Vinez 判断该查哪个项目，遇到需要你决定的地方才来问，查完把结果发回原来的对话。
+
 <p align="center">
-  <sub>说一句要做的事就行 —— 建哪个任务、归哪个项目，都是它自己判的</sub>
+  <sub>演示 · 在工作群里排查订单重复入账</sub>
   <br />
   <img src="https://vinez.ai/imgs/im-mobile.png" width="330" alt="聊天群里的一轮往来：有人让 Vinez 查重复入账，它建了任务 #128、报出根因、停下来问该走哪种修法，得到一句回答后交付" />
 </p>
 
-Vinez 是面向团队的 AI 工程执行中枢：装在一台常开机器上的服务端（`vinezd`），把整个团队的工程需求变成持续、可治理的任务，再编排 AI agent 执行到交付。成员从聊天、Web 或 App 都能发起、协作、随时接管——不必各自安装、各自配置，也不必各自维护一套 agent。
+Vinez 是**团队级 AI 工程执行中心**。少数人维护项目规则、工具和权限，其他同事在企微、飞书、Slack 或钉钉里就能用上团队配置好的 Claude Code 或 Codex。换个项目，还是找同一个 Vinez。
+
+**我们自己的用法**　2026 年 7 月 1 日至 10 月 19 日，20 位成员在 22 个项目里跑了 3,063 项任务。**约 99% 的任务从企微、飞书或 Slack 发起**。[看看团队怎么用](https://vinez.ai/teams)
 
 ### 安装和使用
 
-全队共用一台 Vinez 服务器：在一台常开的电脑上装一次，任务都在它上面跑。同事在聊天里派活，或者用浏览器、App 连上来，自己什么都不用装。
+先挑一个项目、一类经常遇到的问题，比如排查客户反馈。团队准备一台常开的机器和模型订阅或 API Key。装好并接入聊天工具后，请另一位同事从群里发起下一次排查，一起验收结果。
 
 **让 AI 帮你装。** 在要当服务器的那台电脑上打开 Claude Code、Codex 或其他能执行命令的 AI 工具，把这段话发给它：
 
