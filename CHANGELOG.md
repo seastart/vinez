@@ -4,6 +4,54 @@ User-facing changes in each release. Downloads are on the [Releases](https://git
 
 每个版本中用户能感知到的变化。安装包见 [Releases](https://github.com/seastart/vinez/releases) 页面。
 
+## v0.4.3 — 2026-12-13
+
+Upgrade from the web, filter Activity by project, plus a round of routing and stability fixes.
+
+### Added
+
+- System status: "Check for updates" and one-click "Upgrade", with confirmation; if the new version fails to start, it rolls back automatically.
+- Activity: filter task cards by project; each project header links to its activity.
+
+### Changed
+
+- The home page always opens Activity, for admins and no-login mode too.
+
+### Fixed
+
+- After switching agent accounts, resumed tasks no longer exit immediately.
+- Chat routing: tasks mentioned by number in a message, a quoted message or a clarification reply are now considered, instead of a project name overriding them.
+- A mistyped command in a task's chat thread gets a hint instead of being sent to the agent and interrupting its work.
+- "Organize" actually updates the project summary, and picks up the product name from the README.
+- Chat replies follow the language you use on the web, instead of the server's system language.
+- Task conversation page no longer jumps when scrolling up; Activity loads much faster.
+- Upgrade and install no longer fall back to GitHub when DNS is slow on mainland networks.
+- Desktop and mobile apps: pairing errors are translated, and pasting a web address explains what to copy instead.
+
+---
+
+一句话：网页上就能升级，「动态」可按项目筛选，外加一轮路由与稳定性修复。
+
+### 新增
+
+- 系统状态页：「检查更新」与「一键升级」，升级前二次确认；新版本起不来会自动回滚。
+- 「动态」：可按项目筛选任务卡；项目头加了「动态 →」入口。
+
+### 变更
+
+- 首页一律打开「动态」，超管与免登录模式也是。
+
+### 修复
+
+- 换 agent 账号后，续跑的任务不再一启动就退出。
+- 聊天路由：消息、引用的消息或澄清回复里提到的任务号会被纳入考虑，不再被项目名越过。
+- 在任务对话线里打错命令，会收到提示，而不是发给 agent、打断它手上的活。
+- 「整理」真的会更新项目简介，也能读到 README 里的产品名。
+- 聊天回执跟随你在网页上用的语言，不再按服务器的系统语言。
+- 任务对话页往上滚不再跳动；「动态」页加载快了很多。
+- 升级与安装：国内网络 DNS 偏慢时不再误回退到 GitHub。
+- 桌面与手机客户端：配对报错有了英文；粘进网页地址时会说明该复制哪一行。
+
 ## v0.4.2 — 2026-12-05
 
 Small fixes and polish on top of 0.4.1, plus Android readiness for Google Play.
