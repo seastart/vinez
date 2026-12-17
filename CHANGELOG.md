@@ -4,6 +4,60 @@ User-facing changes in each release. Downloads are on the [Releases](https://git
 
 每个版本中用户能感知到的变化。安装包见 [Releases](https://github.com/seastart/vinez/releases) 页面。
 
+## v0.4.4 — 2026-12-17
+
+### Added
+
+**Before upgrading, back up your Vinez database.** Returning to v0.4.3 requires restoring that backup. Changes made after the backup will be lost on restore.
+
+- Team overview shows tasks, token usage and pending replies by project, member and date range.
+- Open deliveries from Activity. Set up daily or weekly tasks by choosing days and a time.
+- Search keyboard shortcuts by action or key combination. Toggle line wrapping in file previews.
+
+### Changed
+
+- First-time setup opens before client updates finish syncing. It skips tools that are ready and lets you change the initial admin password, try a first task or jump to chat channel settings.
+- The board highlights tasks awaiting a reply. On phones, search results span all columns.
+- Project files, search and Git share one toolbar. Tasks waiting to start open in Conversation.
+- Members see all their feedback by default. Administrators see open feedback first.
+- System status puts capacity near the top. Sign-in, device pairing and personal settings are easier to navigate.
+- Unlinked users can get their member ID by messaging the bot privately.
+
+### Fixed
+
+- Selecting a project on iPad no longer closes the new task dialog.
+- On Android, task controls stay on one line and long questions leave room to reply.
+- Schedule previews and run times now follow the server’s time zone.
+- Upgrades preserve access to installed commands. Model setup flags incompatible addresses, and chat commands accept a space after the slash.
+- Boundary alerts no longer misattribute commits pushed by another vinez server.
+
+---
+
+### 新增
+
+**升级前请备份 Vinez 数据库。** 如需退回 v0.4.3，必须同时恢复该备份。恢复后，备份时间之后的改动会丢失。
+
+- 团队概览可按项目、成员和日期区间查看任务、Token 用量和待回复事项。
+- 可在动态页直接查看交付。新建定时任务可按天或按周选择执行时间。
+- 快捷键可按功能或组合键搜索，文件预览可切换自动换行。
+
+### 变更
+
+- 首次安装无需等客户端更新包下载完就能开始设置。引导页自动跳过已就绪的工具，可直接修改初始管理员密码、试派第一条任务或打开聊天通道配置。
+- 看板突出待回复任务，手机搜索可跨列查看结果。
+- 项目页合并文件、搜索和 Git 导航。尚未启动的任务打开后先显示对话。
+- 成员默认看到自己提交的全部反馈，管理员优先看到待处理反馈。
+- 系统状态页优先显示执行容量，登录、设备配对和个人设置的操作更清晰。
+- 尚未绑定账号的成员可私聊机器人获取自己的成员 ID。
+
+### 修复
+
+- 修复 iPad 选择项目时新建任务窗口意外关闭的问题。
+- 修复 Android 新建任务时操作栏换行、展开长问题后回复框被挤压的问题。
+- 定时任务的预览和执行时间统一按服务器时区显示。
+- 升级后保留已安装命令的查找路径。模型配置会提示不兼容的地址，聊天命令允许在斜杠后加空格。
+- 修复多台 vinez 共用仓库时，越界提交告警认错任务和发起人的问题。
+
 ## v0.4.3 — 2026-12-13
 
 Upgrade from the web, filter Activity by project, plus a round of routing and stability fixes.
