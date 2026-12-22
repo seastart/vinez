@@ -4,6 +4,50 @@ User-facing changes in each release. Downloads are on the [Releases](https://git
 
 每个版本中用户能感知到的变化。安装包见 [Releases](https://github.com/seastart/vinez/releases) 页面。
 
+## v0.5.0 — 2026-12-22
+
+### Added
+
+**Before upgrading, back up your Vinez database.** Returning to v0.4.4 requires restoring that backup. Changes made after the backup will be lost on restore.
+
+- Bring someone into a task: ask a colleague to follow it, or hand it over so the agent works on their behalf. Use the ⋯ menu on the task page, or just say so in chat.
+- New Team manager role: sees every project and manages members. Editing a project still needs a grant, and system settings stay with superadmins.
+- Project members: see who can edit, who is read-only and who maintains the shared rules. Managers can change access right there.
+- Tasks stopped by a subscription limit continue on their own when Claude's limit resets, when Codex's 5-hour limit resets, or after you switch accounts.
+- Superadmins can check Claude and Codex subscription limits on System status or with `/usage` in chat.
+
+### Changed
+
+- **Shared project rules are now protected by default.** Only superadmins and members with "Maintain Harness" can have agents edit `AGENTS.md`, `CLAUDE.md`, Skills and agent settings. Other members' agents send suggestions to Team feedback instead. To let more people edit them, turn on "Maintain Harness" under the project's Members.
+- Tasks from read-only members no longer start if file write protection is unavailable on the server.
+
+### Fixed
+
+- Agents working for read-only members are now told not to change the project through another copy or push to its remote repository.
+- Messages sent while an agent is starting up no longer occasionally get stuck in the queue.
+
+---
+
+### 新增
+
+**升级前请备份 Vinez 数据库。** 如需退回 v0.4.4，必须同时恢复该备份。恢复后，备份时间之后的改动会丢失。
+
+- 请人参与任务：可以请同事关注，也可以把任务转交给他，之后 agent 以他的身份干活。在任务页「⋯」菜单里操作，或在聊天里直接说。
+- 新增「团队管理员」角色：能看全部项目、管理成员。改项目仍需授权，系统设置仍归超级管理员。
+- 项目页新增「成员」：谁能改、谁只读、谁维护共享规则一目了然，管理员可直接调整。
+- 因订阅额度用完而停下的任务会自动继续：Claude 额度重置、Codex 的 5 小时额度重置，或换了账号之后。
+- 超级管理员可在系统状态页，或在聊天里发 `/usage`，查看 Claude 和 Codex 的订阅额度。
+
+### 变更
+
+- **项目共享规则默认受保护。** 只有超级管理员和勾选了「维护 Harness」的成员，能让 agent 修改 `AGENTS.md`、`CLAUDE.md`、Skills 和 agent 配置。其他成员的 agent 改为提建议，进入「团队反馈」。要放开给更多人，在项目的「成员」里勾选「维护 Harness」。
+- 服务器的文件写保护不可用时，只读成员的任务不再启动。
+
+### 修复
+
+- 只读成员的 agent 现在会被明确告知：不能通过另一份副本修改项目，也不能推送到远端仓库。
+- 修复 agent 启动期间收到的消息偶尔卡在队列里、没有送达的问题。
+
 ## v0.4.4 — 2026-12-17
 
 ### Added
