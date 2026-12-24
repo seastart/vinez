@@ -4,6 +4,36 @@ User-facing changes in each release. Downloads are on the [Releases](https://git
 
 每个版本中用户能感知到的变化。安装包见 [Releases](https://github.com/seastart/vinez/releases) 页面。
 
+## v0.5.1 — 2026-12-24
+
+### Changed
+
+- Smart routing can turn off model thinking for faster replies. Use Test connection on System status.
+- If you've linked several chat apps, web task updates go only to the one you used last.
+- Rule suggestions from the same task are combined into one.
+
+### Fixed
+
+- Tasks stopped by a usage limit now continue after you change the API key or switch model providers.
+- If an old session can't continue on the new provider, your next message starts a new one from the task's history.
+- Codex tasks on third-party providers no longer appear to be running after the quota or balance runs out.
+- "Notifies" on a task now includes people who were asked to follow it.
+
+---
+
+### 变更
+
+- 智能路由可以关掉模型思考，响应更快。在系统状态页点“测试连接”即可。
+- 绑了多个聊天软件的人，网页任务的通知只发到最近用的那个。
+- 同一任务提的规则建议会合成一条。
+
+### 修复
+
+- 任务因额度用完停下后，换 key 或换模型服务商就能继续。
+- 旧会话在新服务商上接不上时，回一句话就会按任务记录开新会话接着做。
+- Codex 接第三方服务时，额度或余额用完不再一直显示“运行中”。
+- 任务的“通知到”补上了被请来关注的人。
+
 ## v0.5.0 — 2026-12-22
 
 ### Added
