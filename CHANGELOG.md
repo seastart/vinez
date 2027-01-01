@@ -4,6 +4,58 @@ User-facing changes in each release. Downloads are on the [Releases](https://git
 
 每个版本中用户能感知到的变化。安装包见 [Releases](https://github.com/seastart/vinez/releases) 页面。
 
+## v0.6.0 — 2027-01-01
+
+### Added
+
+**Before upgrading, back up your Vinez database.** Returning to v0.5.1 requires restoring that backup. Changes made after the backup will be lost on restore.
+
+- Set up a Feishu or WeCom bot by scanning a QR code under System status → Chat channels. Existing Feishu apps can get missing permissions the same way.
+- Chat channels now show why the last notification wasn't sent. You can also send yourself a test message.
+
+### Changed
+
+- **Saving a file or merging a branch on the web no longer runs the project's Git hooks**, such as pre-commit checks. Run required checks in CI. Commits made by agents are not affected.
+- Any member's agent can now update shared project rules to match its own code changes, and maintainers are notified. Changes to how the team works still go in as suggestions.
+- The app stays signed in on paired devices you keep using, instead of signing out after 90 days.
+- When a subtask has newer results, the parent task sees them the next time you message it.
+- Boundary alerts from the same task are combined into one.
+
+### Fixed
+
+- Security: closed several ways a project's Git settings could get around file write protection, and stopped passing Vinez's own credentials to agents.
+- Claude Code tasks using Zhipu GLM now continue on their own when the 5-hour limit resets.
+- Claude Code tasks no longer pause for 2 minutes when a risky command is blocked.
+- Long messages containing tabs, such as text pasted from a spreadsheet, no longer arrive out of order on older Claude Code versions.
+- Codex reports now use headings, lists and tables instead of one long block of text.
+- Agents no longer write a second, slightly different report in the terminal after submitting one.
+
+---
+
+### 新增
+
+**升级前请备份 Vinez 数据库。** 如需退回 v0.5.1，必须同时恢复该备份。恢复后，备份时间之后的改动会丢失。
+
+- 飞书、企业微信可以扫码创建机器人，在“系统状态 → 聊天通道”里操作。已有的飞书应用也能扫码补全权限。
+- 聊天通道会显示最近一次通知没发出去的原因，也可以给自己发一条测试消息。
+
+### 变更
+
+- **在网页上保存文件、合并分支时，不再运行项目的 Git hook**（如 pre-commit 检查）。必须执行的检查请放到 CI 里。agent 自己的提交不受影响。
+- 所有成员的 agent 都可以让项目共享规则跟上自己改的代码，改完会通知维护者。要改变团队做法的，仍然只能提建议。
+- 已配对的设备只要一直在用，App 就不会再满 90 天掉登录。
+- 子任务有了新结果，你下次给父任务发消息时，它就能看到。
+- 同一任务的越界提醒会合成一条。
+
+### 修复
+
+- 安全：堵住了几种借项目 Git 配置绕过文件写保护的途径，Vinez 自己的凭据也不再传给 agent。
+- Claude Code 接智谱 GLM 时，5 小时额度恢复后任务会自动继续。
+- Claude Code 的危险命令被拦下时，任务不再干等 2 分钟。
+- 修复旧版 Claude Code 上，带制表符的长消息（如从表格里粘贴的内容）文字顺序错乱的问题。
+- Codex 的报告会用标题、列表和表格排版，不再挤成一大段。
+- agent 交付报告后，不再在终端里另写一份略有出入的报告。
+
 ## v0.5.1 — 2026-12-24
 
 ### Changed
